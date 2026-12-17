@@ -1,0 +1,11 @@
+--- a/tests.py
++++ b/tests.py
+@@ -10,7 +10,7 @@
+ 
+ 
+ def initial(cap, top):
+-    return bytearray((i % 255 + 1 if i < top else 0) for i in range(cap))
++    return bytearray(((i + 1) % 256 if i < top else 0) for i in range(cap))
+ 
+ 
+ def arena(es, cap, top, fuel, tag):

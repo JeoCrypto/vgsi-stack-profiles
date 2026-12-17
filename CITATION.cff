@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite this software when reusing the proofs or tests."
+title: "One Input, Two Bytes — A Lean 4 Artifact for Stack Equivalence"
+type: software
+authors:
+  - family-names: "Gonçalves"
+    given-names: "José"
+    affiliation: "VGSI"
+    email: "jose@vgsi.pt"
+version: "1.0.0"
+license: MIT
+abstract: "A formal verification of a single-input equivalence criterion for a bounded byte stack. Includes exact endpoint conditions and differential tests in Python and Lean 4."
+keywords:
+  - Lean 4
+  - formal verification
+  - memory allocation
+  - trace equivalence
